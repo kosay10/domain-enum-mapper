@@ -2,11 +2,6 @@
 
 # -----------------------------
 # author: Kosay Riahi
-# id: 326299146
-# course: network security ZX305
-# project: domain mapper
-# unit : Peres-1024
-# my student Code :s20
 # -----------------------------
 
 timestamp=$(date +%s)
